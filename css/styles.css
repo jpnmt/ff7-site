@@ -1,0 +1,107 @@
+.header h1 {
+    text-align: center;
+    color: #eff1ff;
+    font-family: Verdana, sans-serif;
+}
+
+.header h2 {
+    text-align: center;
+    color: #eff1ff;
+    font-family: Verdana, sans-serif;
+}
+
+body.index p {
+    text-align: center;
+    color: #eff1ff;
+    font-family: Verdana, sans-serif;
+
+    font-size: small;
+
+}
+
+body.confirm p {
+    text-align: center;
+    color: #eff1ff;
+    font-family: Verdana, sans-serif;
+
+    font-size: small;
+
+
+}
+
+form.fields table{
+    text-align: center;
+
+    color: #eff1ff;
+    font-family: Verdana, sans-serif;
+    width:100px;
+    margin-left: auto;
+    margin-right: auto;
+
+
+}
+
+footer {
+    position: fixed;
+    bottom: 0px;
+    left: 500px;
+}
+
+footer h6 {
+    color: #eff1ff;
+    font-family: Verdana, sans-serif;
+
+    position: relative;
+}
+
+picture.p {
+
+    width:40px;
+    height:15px;
+    left: 500px;
+}
+
+
+input, select, textarea {
+    color: black;
+}
+
+div.move {
+    position: relative;
+    animation-name: moving;
+    animation-duration: 4s;
+
+}
+
+@keyframes moving {
+    0% {left:0px; top:0px;}
+    25% {left:300px; top:0px;}
+    50% {left:300px; top:300px;}
+    75% {left:0px; top:300px;}
+    100% {left:0px; top:0px;}
+}
+
+div.move1 {
+    position: relative;
+    animation-name: move1;
+    animation-duration: 8s;
+}
+
+@keyframes move1 {
+    0% {left:500px; top:0px;}
+    25% {left:450px; top:0px;}
+    50% {left:400px; top:0px;}
+    75% {left: 300px; top:0px;}
+    100% {left:0px; top:0px;}
+}
+
+.error {
+    color: #eff1ff;
+    font-family: Verdana, sans-serif;
+
+}
+
+
+
+
+

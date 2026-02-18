@@ -1,0 +1,32 @@
+body.index {
+    background-image: url("../images/back.png"), url("../images/reactor.jpeg");
+    background-repeat: repeat-y;
+    background-position: center;
+    height: auto;
+    width: auto;
+}
+div.reg {
+    background-image: url("../images/back.png"), url("../images/church.jpeg");
+    background-repeat: repeat-y;
+    background-position: center;
+    height: auto;
+    width: auto;
+
+}
+
+body.animation {
+    background-image: url("../images/back.png"), url("../images/midgar.jpeg");
+    background-repeat: repeat-y;
+    background-position: center;
+    height: auto;
+    width: auto;
+
+}
+
+div.links {
+    background-image: url("../images/back2.png");
+}
+
+div.links1 {
+    background-image: url("../images/back2.png");
+}
